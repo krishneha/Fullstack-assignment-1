@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Campus Drive Attendance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Student Placement List</h2>
+        
+        <div class="input-group">
+            <input type="text" id="studentName" placeholder="Student Name">
+            <input type="text" id="companyName" placeholder="Company Name">
+            <button onclick="addStudent()">Add Student</button>
+            <button onclick="fetchMore()">Fetch More (AJAX)</button>
+        </div>
+
+        <table id="studentTable">
+            <thead>
+                <tr>
+                    <th>Student Name</th>
+                    <th>Company</th>
+                </tr>
+            </thead>
+            <tbody id="tableBody">
+                <tr><td>Arjun</td><td>Google</td></tr>
+                <tr><td>Deepa</td><td>Microsoft</td></tr>
+            </tbody>
+        </table>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
